@@ -1,0 +1,17 @@
+[project]
+name = "vexostream-core"
+version = "1.0.0"
+description = "High-speed Python media extraction, metadata normalization, and streaming backend powering VexoStream."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.120.0",
+    "uvicorn>=0.35.0",
+    "httpx[socks]>=0.28.1",
+    "lxml>=5.4.0",
+    "beautifulsoup4>=4.13.0",
+    "yt-dlp[default,curl-cffi]>=2025.10.22",
+    "cachetools>=5.5.0",
+    "requests>=2.32.0",
+    "pysocks>=1.7.1",
+]
